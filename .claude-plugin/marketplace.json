@@ -1,0 +1,11 @@
+{
+  "name": "jev-local",
+  "owner": { "name": "jev-chrome" },
+  "plugins": [
+    {
+      "name": "jev-browser",
+      "source": "./plugin",
+      "description": "Real browser with the user's logins: give a task, look, wait."
+    }
+  ]
+}

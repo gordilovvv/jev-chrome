@@ -1,0 +1,11 @@
+# DeepSeek Harness: добавить запись в ~/.dsh/profiles/<профиль>/cordis.patch.yml
+# (у десктоп-приложения профиль desktop). Сервер ставится через npx из репозитория, путь не нужен.
+# Формат сверен с README плагина dsh-mcp-client из приложения 0.3.0-rc.1; живой запуск не проверен.
+- insert:
+    - id: mcp-jev-browser
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: jev-browser
+        transport: stdio
+        command: npx
+        args: ['-y', 'github:gordilovvv/jev-chrome', 'http://127.0.0.1:9222']

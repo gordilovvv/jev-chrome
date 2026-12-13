@@ -1,0 +1,12 @@
+{
+  "name": "jev-local",
+  "interface": { "displayName": "Jev" },
+  "plugins": [
+    {
+      "name": "jev-browser",
+      "source": { "source": "local", "path": "./plugin" },
+      "policy": { "installation": "AVAILABLE" },
+      "category": "Productivity"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "jev-browser": {
+      "command": "node",
+      "args": [
+        "--conditions=development",
+        "--env-file=.env",
+        "--import",
+        "tsx",
+        "src/Mcp.ts",
+        "http://127.0.0.1:9222"
+      ]
+    }
+  }
+}

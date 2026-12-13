@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "jev-browser": {
+      "command": "node",
+      "args": ["./server/Mcp.mjs", "http://127.0.0.1:9222"],
+      "cwd": "."
+    }
+  }
+}
